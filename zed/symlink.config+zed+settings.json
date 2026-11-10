@@ -69,6 +69,7 @@
   },
   "languages": {
     "Python": {
+      "line_ending": "enforce_lf",
       "language_servers": ["ruff"],
       // "language_servers": [
       //   // Disable basedpyright and enable Ty, and otherwise

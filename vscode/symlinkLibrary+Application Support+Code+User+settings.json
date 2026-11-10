@@ -140,4 +140,6 @@
   "chat.experimental.incrementalRendering.animationStyle": "none",
   "chat.experimental.incrementalRendering.buffering": "paragraph",
   "chat.exploreAgent.defaultModel": "GPT-6 Luna (copilot)",
+  "chat.persistentProgressVerbosity": "verbose",
+  "chat.inlineAttachments.enabled": true,
 }
