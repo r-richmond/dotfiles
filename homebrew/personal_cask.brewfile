@@ -1,4 +1,5 @@
 cask '1password@7' # https://1password.com/ - Password manager
 cask 'discord' # https://discord.com/ - Communication
+cask 'dropbox' # https://www.dropbox.com/ - Cloud storage
 cask 'little-snitch' # https://www.obdev.at/products/littlesnitch/index.html - Firewall
 cask 'lm-studio' # https://lmstudio.ai/ - Local LLMs
